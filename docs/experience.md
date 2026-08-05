@@ -84,7 +84,7 @@ according to client requirements.
 ## Education
 
 ### B.Sc in Geodesy and Geomatics Engineering
-**Bandung Institiue of Technology** | *2020*
+**Bandung Institute of Technology** | *2020*
 
 ---
 
