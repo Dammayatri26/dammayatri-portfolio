@@ -55,6 +55,18 @@ Processed airborne LiDAR and photogrammetry data — from raw trajectory extract
 </div>
 
 <div class="project-card" markdown>
+![](../assets/images/webgis.png)
+
+**[Web & Programming](index-web.md)**
+
+Developed interactive WebGIS applications and automated geospatial workflows using web technologies and Python. Combined spatial data processing, analysis, and visualisation to build interactive web maps, streamline GIS tasks, and deliver accessible geospatial solutions.
+
+`[Python]` `[GeoPandas]` `[Leaflet.js]` `[HTML]` `[CSS]` `[Javascript]` 
+
+[View Project →](index-web.md){ .md-button }
+</div>
+
+<div class="project-card" markdown>
 ![](../assets/images/uav.png)
 
 **[Photogrammetry / UAV Data Processing](index-uav.md)**

@@ -94,13 +94,12 @@ Originally from Indonesia, currently based in Brisbane, Australia on Work and Ho
     - Data Processing (Orthophoto, DTM, DSM)
     - Photogrammetry Software: Agisoft Metashape, PIX4D
 
--   :material-earth:{ .lg .middle } **Web & Cloud**
+-   :material-earth:{ .lg .middle } **Web & Programming**
 
     ---
 
-    - ArcGIS Online
-    - Storymaps
-    - ArcGIS Dashboard
+    - ArcGIS Online, ArcGIS Dashboard, Storymaps
+    - Python
     - QGIS2Web
     - PyQGIS
     - Leaflet.js, Folium, MapLibre GL JS

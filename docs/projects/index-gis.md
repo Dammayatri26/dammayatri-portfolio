@@ -19,18 +19,6 @@ A selection of my GIS projects. Click any card to see the full write-up.
 <div class="grid" markdown>
 
 <div class="project-card" markdown>
-![](../assets/images/heatmap.png)
-
-**[Food and Beverages Heatmap Analysis and Population Density for Starbucks Coffe Expansion Using Python](https://colab.research.google.com/drive/1JLaT-5TaQW8vMFhGgMnMiRZEaoLMf0VL?usp=sharing)**
-
-Analyzed population density and food & beverage points of interest across a hexagonal grid using Python to identify potential Starbucks expansion locations. The final output overlays a population density hexagon map with a heatmap of nearby F&B points of interest, highlighting areas with strong demographic and market demand.
-
-`[Python]` `[Hexagon]` `[Heatmap]`
-
-[View Script and WebGIS](https://colab.research.google.com/drive/1JLaT-5TaQW8vMFhGgMnMiRZEaoLMf0VL?usp=sharing){ .md-button }
-</div>
-
-<div class="project-card" markdown>
 ![](../assets/images/dashboard.png)
 
 **[Restore Africa Project Monitoring Dashboard](gis-dashboard.md)**
